@@ -1,0 +1,35 @@
+# Unity generated folders - DO NOT push these
+/Library/
+/Temp/
+/Logs/
+/obj/
+/Build/
+/Builds/
+/UserSettings/
+
+# Unity auto-generated meta files for hidden OS files
+.DS_Store
+Thumbs.db
+
+# Visual Studio / Rider
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# JetBrains
+.idea/
+*.iml
+
+# Crash logs
+sysinfo.txt
+crashlytics-build.properties
+
+# Keep these (important Unity files):
+# /Assets/         ✅ your scenes, scripts, prefabs, sprites
+# /ProjectSettings/ ✅ project configuration
+# /Packages/       ✅ package dependencies
+# /MyGameBuild/    ✅ built .exe for players to run directly
